@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="TGCore — Automatizá tu servidor de Discord en minutos. Simple, profesional, sin complicaciones." />
+  <title>TGStudios · TGCore</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,300&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ░░ NAVBAR ░░ -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#" class="nav-logo">
+        <span class="logo-mark">TG</span><span class="logo-text">Studios</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#features">Funciones</a></li>
+        <li><a href="#pricing">Planes</a></li>
+        <li><a href="#contact">Contacto</a></li>
+      </ul>
+      <a href="#" class="btn btn-nav" id="addBotNav">Agregar Bot</a>
+      <button class="nav-burger" id="navBurger" aria-label="Abrir menú">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <!-- Mobile menu -->
+    <div class="nav-mobile" id="navMobile">
+      <ul>
+        <li><a href="#features" class="mobile-link">Funciones</a></li>
+        <li><a href="#pricing" class="mobile-link">Planes</a></li>
+        <li><a href="#contact" class="mobile-link">Contacto</a></li>
+        <li><a href="#" class="btn btn-primary mobile-link">Agregar Bot</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ░░ HERO ░░ -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <div class="hero-orb hero-orb--1"></div>
+      <div class="hero-orb hero-orb--2"></div>
+      <div class="grid-overlay"></div>
+    </div>
+    <div class="container hero-content">
+      <div class="hero-badge reveal">
+        <span class="badge-dot"></span>TGCore v2 — Ahora disponible
+      </div>
+      <h1 class="hero-title reveal reveal--delay-1">
+        Automatizá tu servidor<br />
+        <em>de Discord</em> en minutos
+      </h1>
+      <p class="hero-sub reveal reveal--delay-2">
+        Simple. Profesional. Sin complicaciones.
+      </p>
+      <div class="hero-actions reveal reveal--delay-3">
+        <a href="#" class="btn btn-primary">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994a.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03z"/></svg>
+          Agregar a Discord
+        </a>
+        <a href="#features" class="btn btn-ghost">
+          Ver funciones
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+      </div>
+      <div class="hero-stats reveal reveal--delay-4">
+        <div class="stat">
+          <span class="stat-num">500+</span>
+          <span class="stat-label">Servidores</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num">99.9%</span>
+          <span class="stat-label">Uptime</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num">24/7</span>
+          <span class="stat-label">Activo</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll-hint">
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ░░ FEATURES ░░ -->
+  <section class="features section" id="features">
+    <div class="container">
+      <div class="section-label reveal">Funcionalidades</div>
+      <h2 class="section-title reveal reveal--delay-1">
+        Todo lo que necesitás,<br />nada que no necesitás.
+      </h2>
+      <p class="section-sub reveal reveal--delay-2">
+        TGCore fue diseñado para ser directo. Sin configuraciones interminables, sin curva de aprendizaje.
+      </p>
+
+      <div class="features-grid">
+
+        <!-- Feature 1 -->
+        <div class="feature-card reveal reveal--delay-1">
+          <div class="feature-icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10S2 17.523 2 12z"/><path d="M8 12h8M12 8l4 4-4 4"/></svg>
+          </div>
+          <div class="feature-body">
+            <h3>Sistema de Tickets</h3>
+            <p>Gestioná el soporte de tu comunidad con tickets organizados, paneles de control y historial completo. Todo sin salir de Discord.</p>
+          </div>
+          <div class="feature-tag">Popular</div>
+        </div>
+
+        <!-- Feature 2 -->
+        <div class="feature-card reveal reveal--delay-2">
+          <div class="feature-icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 12l2 2 4-4"/><path d="M21 12c0 1.657-4.03 3-9 3s-9-1.343-9-3"/><path d="M3 12V6c0-1.657 4.03-3 9-3s9 1.343 9 3v6"/><path d="M3 12v6c0 1.657 4.03 3 9 3s9-1.343 9-3v-6"/></svg>
+          </div>
+          <div class="feature-body">
+            <h3>Verificación Automática</h3>
+            <p>Protegé tu servidor de bots y raids. Sistema de verificación fluido que no molesta a usuarios reales pero detiene las amenazas.</p>
+          </div>
+        </div>
+
+        <!-- Feature 3 -->
+        <div class="feature-card reveal reveal--delay-3">
+          <div class="feature-icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+          </div>
+          <div class="feature-body">
+            <h3>Logs Claros</h3>
+            <p>Sabé exactamente qué pasa en tu servidor. Logs detallados de mensajes, entradas, salidas y acciones de moderación en tiempo real.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ░░ HOW IT WORKS ░░ -->
+  <section class="how section" id="how">
+    <div class="container">
+      <div class="section-label reveal">Proceso</div>
+      <h2 class="section-title reveal reveal--delay-1">Listo en 3 pasos.</h2>
+
+      <div class="steps">
+        <div class="step reveal reveal--delay-1">
+          <div class="step-num">01</div>
+          <div class="step-content">
+            <h3>Agregá el bot</h3>
+            <p>Un clic y TGCore entra a tu servidor con los permisos justos y necesarios.</p>
+          </div>
+        </div>
+        <div class="step-connector reveal reveal--delay-2"></div>
+        <div class="step reveal reveal--delay-2">
+          <div class="step-num">02</div>
+          <div class="step-content">
+            <h3>Configurá con <code>/setup</code></h3>
+            <p>Un comando interactivo que guía toda la configuración. Sin archivos, sin código.</p>
+          </div>
+        </div>
+        <div class="step-connector reveal reveal--delay-3"></div>
+        <div class="step reveal reveal--delay-3">
+          <div class="step-num">03</div>
+          <div class="step-content">
+            <h3>Listo</h3>
+            <p>Tu servidor funciona solo. TGCore se encarga del resto 24/7.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ░░ PRICING ░░ -->
+  <section class="pricing section" id="pricing">
+    <div class="container">
+      <div class="section-label reveal">Planes</div>
+      <h2 class="section-title reveal reveal--delay-1">Empezá gratis.<br />Escalá cuando quieras.</h2>
+
+      <div class="pricing-grid">
+
+        <!-- Free -->
+        <div class="pricing-card reveal reveal--delay-1">
+          <div class="pricing-header">
+            <div class="pricing-plan">Free</div>
+            <div class="pricing-price">
+              <span class="price-amount">$0</span>
+              <span class="price-period">/ siempre</span>
+            </div>
+            <p class="pricing-desc">Ideal para empezar y explorar las funciones esenciales.</p>
+          </div>
+          <ul class="pricing-features">
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+              Sistema de tickets básico
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+              Verificación de nuevos miembros
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+              Logs esenciales
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+              Hasta 1 servidor
+            </li>
+            <li class="disabled">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+              Soporte prioritario
+            </li>
+            <li class="disabled">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+              Funciones avanzadas
+            </li>
+          </ul>
+          <a href="#" class="btn btn-outline btn-full">Empezar gratis</a>
+        </div>
+
+        <!-- Pro -->
+        <div class="pricing-card pricing-card--pro reveal reveal--delay-2">
+          <div class="pricing-badge">Recomendado</div>
+          <div class="pricing-header">
+            <div class="pricing-plan">Pro</div>
+            <div class="pricing-price">
+              <span class="price-amount">$5</span>
+              <span class="price-period">/ mes</span>
+            </div>
+            <p class="pricing-desc">Sin límites. Para servidores que quieren lo mejor.</p>
+          </div>
+          <ul class="pricing-features">
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+              Todo lo del plan Free
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+              Funciones avanzadas sin límite
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+              Servidores ilimitados
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+              Soporte prioritario 24/7
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+              Acceso anticipado a nuevas funciones
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+              Panel de estadísticas
+            </li>
+          </ul>
+          <a href="#contact" class="btn btn-primary btn-full">Conseguir Pro</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ░░ CONTACT ░░ -->
+  <section class="contact section" id="contact">
+    <div class="container">
+      <div class="section-label reveal">Contacto</div>
+      <h2 class="section-title reveal reveal--delay-1">¿Preguntas? Hablemos.</h2>
+      <p class="section-sub reveal reveal--delay-2">
+        Respondemos rápido. Sin tickets de soporte eternos.
+      </p>
+
+      <div class="contact-grid reveal reveal--delay-3">
+
+        <!-- Discord -->
+        <div class="contact-card">
+          <div class="contact-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994a.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03z"/></svg>
+          </div>
+          <div class="contact-info">
+            <span class="contact-label">Discord</span>
+            <span class="contact-value" id="discordTag">tgstudios</span>
+          </div>
+          <div class="contact-actions">
+            <button class="btn btn-icon copy-btn" data-copy="tgstudios" aria-label="Copiar usuario de Discord">
+              <svg class="icon-copy" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              <svg class="icon-check" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+            </button>
+            <a href="https://discord.gg/tgstudios" target="_blank" rel="noopener" class="btn btn-sm">Unirse</a>
+          </div>
+        </div>
+
+        <!-- Email -->
+        <div class="contact-card">
+          <div class="contact-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          </div>
+          <div class="contact-info">
+            <span class="contact-label">Email</span>
+            <span class="contact-value" id="emailAddr">contact@tgstudios.dev</span>
+          </div>
+          <div class="contact-actions">
+            <button class="btn btn-icon copy-btn" data-copy="contact@tgstudios.dev" aria-label="Copiar email">
+              <svg class="icon-copy" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              <svg class="icon-check" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+            </button>
+            <a href="mailto:contact@tgstudios.dev" class="btn btn-sm">Escribir</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ░░ FOOTER ░░ -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="#" class="nav-logo">
+          <span class="logo-mark">TG</span><span class="logo-text">Studios</span>
+        </a>
+        <p>Construido con cuidado para comunidades de Discord.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#features">Funciones</a>
+        <a href="#pricing">Planes</a>
+        <a href="#contact">Contacto</a>
+        <a href="https://discord.gg/tgstudios" target="_blank" rel="noopener">Discord</a>
+      </div>
+      <div class="footer-copy">
+        &copy; <span id="year"></span> TGStudios. Todos los derechos reservados.
+      </div>
+    </div>
+  </footer>
+
+  <!-- Toast notification -->
+  <div class="toast" id="toast">
+    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+    Copiado al portapapeles
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
